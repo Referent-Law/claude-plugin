@@ -5,7 +5,7 @@ Claude Code plugin for [Referent](https://referent.law), the Legal AI Native CRM
 ## Install
 
 ```
-/plugin marketplace add referent-law/referent-claude-plugin
+/plugin marketplace add Referent-Law/claude-plugin
 /plugin install referent@referent-law
 ```
 
