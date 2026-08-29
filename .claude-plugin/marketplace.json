@@ -1,0 +1,12 @@
+{
+  "name": "referent-law",
+  "owner": { "name": "Referent Law", "url": "https://referent.law" },
+  "description": "Referent — Legal AI Native CRM plugins for Claude",
+  "plugins": [
+    {
+      "name": "referent",
+      "source": "./",
+      "description": "Referent — Legal AI Native CRM over MCP"
+    }
+  ]
+}

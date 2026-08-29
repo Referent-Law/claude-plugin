@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "referent": {
+      "type": "http",
+      "url": "https://mcp.referent.law/mcp"
+    }
+  }
+}
