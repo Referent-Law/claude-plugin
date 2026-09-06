@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+  <img src="assets/logo-light.png" alt="Referent" width="72" height="72">
+</picture>
+
 # Referent — Legal AI Native CRM
 
 Claude plugin for [Referent](https://referent.law), the Legal AI Native CRM. It connects Claude to your firm's workspace over MCP — clients, matters, tasks, time tracking, calendar, documents, billing, and activity — and adds skills that teach Claude how legal practice work is actually done.
