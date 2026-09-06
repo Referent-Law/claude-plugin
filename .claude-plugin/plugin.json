@@ -1,7 +1,22 @@
 {
   "name": "referent",
-  "description": "Referent — Legal AI Native CRM: clients, matters, tasks, time, documents, billing",
-  "version": "1.0.0",
-  "author": { "name": "Referent Law" },
-  "homepage": "https://referent.law"
+  "displayName": "Referent",
+  "version": "1.1.0",
+  "description": "Legal AI Native CRM for law firms. Connects Claude to your firm's workspace over MCP: clients, matters, tasks, time tracking, calendar, documents, and billing.",
+  "author": {
+    "name": "Referent Law",
+    "url": "https://referent.law"
+  },
+  "homepage": "https://referent.law/mcp/",
+  "repository": "https://github.com/Referent-Law/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "legal",
+    "law-firm",
+    "crm",
+    "matter-management",
+    "time-tracking",
+    "billing",
+    "practice-management"
+  ]
 }
